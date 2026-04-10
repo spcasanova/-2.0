@@ -1,0 +1,5 @@
+{
+  "name": "Fibonacci Spirals",
+  "description": "A web page introducing the Fibonacci sequence with an animated background of four golden spirals.",
+  "requestFramePermissions": []
+}
